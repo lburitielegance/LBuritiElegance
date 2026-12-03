@@ -370,9 +370,24 @@ body.ready .arch{animation:archIn 1.3s var(--ease) .6s forwards}
   .marquee-item{font-size:1.1rem}
 }
 @media (max-width:480px){
-  .grid{grid-template-columns:1fr;max-width:340px}
   .section-title{font-size:1.8rem}
   .hero-visual{min-height:470px}
 }
 @media (pointer:coarse){.cursor{display:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* ----- Celular: 2 cards por linha ----- */
+@media (max-width:600px){
+  .section{padding:110px 12px 60px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px;max-width:none}
+  .card{border-radius:16px}
+  .card-info{padding:12px 10px 14px}
+  .card-info h3{font-size:.88rem;line-height:1.25}
+  .price{font-size:1.05rem}
+  .badge{top:8px;left:8px;font-size:.55rem;padding:4px 9px;letter-spacing:1px}
+  .swatches{gap:6px;margin-top:8px;padding-top:8px}
+  .swatch{width:21px;height:21px;font-size:.55rem}
+  .card-info .swatches+.btn-add,.card-info .price+.btn-add{margin-top:12px}
+  .btn-add{padding:10px 4px;font-size:.6rem;letter-spacing:.8px;gap:4px}
+  .btn-add svg{width:12px;height:12px}
+}
